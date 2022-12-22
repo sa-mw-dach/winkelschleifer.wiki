@@ -21,3 +21,5 @@ rosa create cluster --cluster-name winkelschleifer --sts --role-arn arn:aws:iam:
 Check the cluster status on console.redhat.com
 You might need to add some details manually:
 
+![image](https://user-images.githubusercontent.com/33693133/209103599-80cf9351-0dbd-4075-904e-8d35e50de14d.png)
+
